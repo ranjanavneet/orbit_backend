@@ -1,0 +1,25 @@
+# Node module
+node_modules
+node_modules/
+
+# Environment
+.env
+
+# Logs
+logs/*
+*.log
+!logs/.gitkeep
+
+# Build
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# PM2 dump files
+pids/
